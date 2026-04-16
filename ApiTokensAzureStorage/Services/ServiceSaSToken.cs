@@ -21,7 +21,8 @@ namespace ApiTokensAzureStorage.Services
         {
             //NECESITAMOS LOS PERMISOS DE ACCESO
             TableSasPermissions permisos =
-                TableSasPermissions.Read;
+                TableSasPermissions.Read | 
+                TableSasPermissions.Add;
             //EL ACCESO A TOKEN ESTA DELIMITADO POR UN TIEMPO
             //DETERMINADO
             TableSasBuilder builder =
